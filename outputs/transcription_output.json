@@ -1,0 +1,1103 @@
+{
+  "status_code": 200,
+  "response": {
+    "durationMilliseconds": 70506,
+    "combinedPhrases": [
+      {
+        "text": "Hello, my name is Bakul Gupta. I'm from Magic Bus. I'm looking for potential candidates who can join our NGO and get a job opportunities in future. So are you one of those candidates? Maybe you can just ask me some few questionaries and then we can decide which are certain factors. So what's your name? My name is Vanshika Bajaj. And what's your current age? It's 24 and may I know like if you're. Crossed 12th class or not? Yes, yes, I've passed 12th. OK, that's cool. And what are your current interest or skill set? If you have gained something. I would really like to apply and get a job in IT sector, maybe as a developer role. OK, that's great. Can I get your phone number to have some followups and stuff? Yes, sure. It's 9518387046. So would you be willing to join our NGO if given an opportunity to learn new skills? Definitely. I would definitely prefer trainings before actually joining the job. Thanks. Thank you."
+      }
+    ],
+    "phrases": [
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 1040,
+        "durationMilliseconds": 1840,
+        "text": "Hello, my name is Bakul Gupta.",
+        "words": [
+          {
+            "text": "Hello,",
+            "offsetMilliseconds": 1040,
+            "durationMilliseconds": 400
+          },
+          {
+            "text": "my",
+            "offsetMilliseconds": 1600,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "name",
+            "offsetMilliseconds": 1840,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "is",
+            "offsetMilliseconds": 2000,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "Bakul",
+            "offsetMilliseconds": 2080,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "Gupta.",
+            "offsetMilliseconds": 2440,
+            "durationMilliseconds": 440
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.8064744
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 2960,
+        "durationMilliseconds": 1280,
+        "text": "I'm from Magic Bus.",
+        "words": [
+          {
+            "text": "I'm",
+            "offsetMilliseconds": 2960,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "from",
+            "offsetMilliseconds": 3200,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "Magic",
+            "offsetMilliseconds": 3360,
+            "durationMilliseconds": 400
+          },
+          {
+            "text": "Bus.",
+            "offsetMilliseconds": 3840,
+            "durationMilliseconds": 400
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.8064744
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 4320,
+        "durationMilliseconds": 7520,
+        "text": "I'm looking for potential candidates who can join our NGO and get a job opportunities in future.",
+        "words": [
+          {
+            "text": "I'm",
+            "offsetMilliseconds": 4320,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "looking",
+            "offsetMilliseconds": 4640,
+            "durationMilliseconds": 400
+          },
+          {
+            "text": "for",
+            "offsetMilliseconds": 5040,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "potential",
+            "offsetMilliseconds": 5680,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "candidates",
+            "offsetMilliseconds": 6160,
+            "durationMilliseconds": 640
+          },
+          {
+            "text": "who",
+            "offsetMilliseconds": 6800,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "can",
+            "offsetMilliseconds": 6960,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "join",
+            "offsetMilliseconds": 7200,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "our",
+            "offsetMilliseconds": 7360,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "NGO",
+            "offsetMilliseconds": 7440,
+            "durationMilliseconds": 760
+          },
+          {
+            "text": "and",
+            "offsetMilliseconds": 8320,
+            "durationMilliseconds": 440
+          },
+          {
+            "text": "get",
+            "offsetMilliseconds": 9200,
+            "durationMilliseconds": 560
+          },
+          {
+            "text": "a",
+            "offsetMilliseconds": 9760,
+            "durationMilliseconds": 40
+          },
+          {
+            "text": "job",
+            "offsetMilliseconds": 9800,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "opportunities",
+            "offsetMilliseconds": 9920,
+            "durationMilliseconds": 960
+          },
+          {
+            "text": "in",
+            "offsetMilliseconds": 11040,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "future.",
+            "offsetMilliseconds": 11280,
+            "durationMilliseconds": 560
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.8064744
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 11840,
+        "durationMilliseconds": 2080,
+        "text": "So are you one of those candidates?",
+        "words": [
+          {
+            "text": "So",
+            "offsetMilliseconds": 11840,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "are",
+            "offsetMilliseconds": 12480,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "you",
+            "offsetMilliseconds": 12600,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "one",
+            "offsetMilliseconds": 12680,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "of",
+            "offsetMilliseconds": 12920,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "those",
+            "offsetMilliseconds": 13000,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "candidates?",
+            "offsetMilliseconds": 13200,
+            "durationMilliseconds": 720
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.8064744
+      },
+      {
+        "speaker": 2,
+        "offsetMilliseconds": 15200,
+        "durationMilliseconds": 5360,
+        "text": "Maybe you can just ask me some few questionaries and then we can decide which are certain factors.",
+        "words": [
+          {
+            "text": "Maybe",
+            "offsetMilliseconds": 15200,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "you",
+            "offsetMilliseconds": 15520,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "can",
+            "offsetMilliseconds": 15640,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "just",
+            "offsetMilliseconds": 15840,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "ask",
+            "offsetMilliseconds": 16000,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "me",
+            "offsetMilliseconds": 16280,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "some",
+            "offsetMilliseconds": 16480,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "few",
+            "offsetMilliseconds": 16720,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "questionaries",
+            "offsetMilliseconds": 16880,
+            "durationMilliseconds": 720
+          },
+          {
+            "text": "and",
+            "offsetMilliseconds": 17600,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "then",
+            "offsetMilliseconds": 17720,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "we",
+            "offsetMilliseconds": 17920,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "can",
+            "offsetMilliseconds": 18000,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "decide",
+            "offsetMilliseconds": 18240,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "which",
+            "offsetMilliseconds": 19240,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "are",
+            "offsetMilliseconds": 19400,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "certain",
+            "offsetMilliseconds": 19520,
+            "durationMilliseconds": 440
+          },
+          {
+            "text": "factors.",
+            "offsetMilliseconds": 19960,
+            "durationMilliseconds": 600
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.8064744
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 20880,
+        "durationMilliseconds": 800,
+        "text": "So what's your name?",
+        "words": [
+          {
+            "text": "So",
+            "offsetMilliseconds": 20880,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "what's",
+            "offsetMilliseconds": 21000,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "your",
+            "offsetMilliseconds": 21240,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "name?",
+            "offsetMilliseconds": 21360,
+            "durationMilliseconds": 320
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.8064744
+      },
+      {
+        "speaker": 2,
+        "offsetMilliseconds": 22160,
+        "durationMilliseconds": 1600,
+        "text": "My name is Vanshika Bajaj.",
+        "words": [
+          {
+            "text": "My",
+            "offsetMilliseconds": 22160,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "name",
+            "offsetMilliseconds": 22320,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "is",
+            "offsetMilliseconds": 22520,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "Vanshika",
+            "offsetMilliseconds": 22680,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "Bajaj.",
+            "offsetMilliseconds": 23160,
+            "durationMilliseconds": 600
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.8064744
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 24240,
+        "durationMilliseconds": 1360,
+        "text": "And what's your current age?",
+        "words": [
+          {
+            "text": "And",
+            "offsetMilliseconds": 24240,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "what's",
+            "offsetMilliseconds": 24520,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "your",
+            "offsetMilliseconds": 24720,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "current",
+            "offsetMilliseconds": 24880,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "age?",
+            "offsetMilliseconds": 25200,
+            "durationMilliseconds": 400
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.8064744
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 25680,
+        "durationMilliseconds": 3360,
+        "text": "It's 24 and may I know like if you're.",
+        "words": [
+          {
+            "text": "It's",
+            "offsetMilliseconds": 25680,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "24",
+            "offsetMilliseconds": 26000,
+            "durationMilliseconds": 600
+          },
+          {
+            "text": "and",
+            "offsetMilliseconds": 27280,
+            "durationMilliseconds": 560
+          },
+          {
+            "text": "may",
+            "offsetMilliseconds": 27840,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "I",
+            "offsetMilliseconds": 28000,
+            "durationMilliseconds": 40
+          },
+          {
+            "text": "know",
+            "offsetMilliseconds": 28040,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "like",
+            "offsetMilliseconds": 28320,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "if",
+            "offsetMilliseconds": 28640,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "you're.",
+            "offsetMilliseconds": 28800,
+            "durationMilliseconds": 240
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.8064744
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 29360,
+        "durationMilliseconds": 1200,
+        "text": "Crossed 12th class or not?",
+        "words": [
+          {
+            "text": "Crossed",
+            "offsetMilliseconds": 29360,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "12th",
+            "offsetMilliseconds": 29680,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "class",
+            "offsetMilliseconds": 29960,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "or",
+            "offsetMilliseconds": 30240,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "not?",
+            "offsetMilliseconds": 30320,
+            "durationMilliseconds": 240
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 2,
+        "offsetMilliseconds": 30960,
+        "durationMilliseconds": 1760,
+        "text": "Yes, yes, I've passed 12th.",
+        "words": [
+          {
+            "text": "Yes,",
+            "offsetMilliseconds": 30960,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "yes,",
+            "offsetMilliseconds": 31240,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "I've",
+            "offsetMilliseconds": 31520,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "passed",
+            "offsetMilliseconds": 31760,
+            "durationMilliseconds": 400
+          },
+          {
+            "text": "12th.",
+            "offsetMilliseconds": 32400,
+            "durationMilliseconds": 320
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 33680,
+        "durationMilliseconds": 960,
+        "text": "OK, that's cool.",
+        "words": [
+          {
+            "text": "OK,",
+            "offsetMilliseconds": 33680,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "that's",
+            "offsetMilliseconds": 33840,
+            "durationMilliseconds": 360
+          },
+          {
+            "text": "cool.",
+            "offsetMilliseconds": 34200,
+            "durationMilliseconds": 440
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 34720,
+        "durationMilliseconds": 2800,
+        "text": "And what are your current interest or skill set?",
+        "words": [
+          {
+            "text": "And",
+            "offsetMilliseconds": 34720,
+            "durationMilliseconds": 360
+          },
+          {
+            "text": "what",
+            "offsetMilliseconds": 35080,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "are",
+            "offsetMilliseconds": 35280,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "your",
+            "offsetMilliseconds": 35360,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "current",
+            "offsetMilliseconds": 35480,
+            "durationMilliseconds": 360
+          },
+          {
+            "text": "interest",
+            "offsetMilliseconds": 35840,
+            "durationMilliseconds": 640
+          },
+          {
+            "text": "or",
+            "offsetMilliseconds": 36480,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "skill",
+            "offsetMilliseconds": 36880,
+            "durationMilliseconds": 400
+          },
+          {
+            "text": "set?",
+            "offsetMilliseconds": 37280,
+            "durationMilliseconds": 240
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 37680,
+        "durationMilliseconds": 1200,
+        "text": "If you have gained something.",
+        "words": [
+          {
+            "text": "If",
+            "offsetMilliseconds": 37680,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "you",
+            "offsetMilliseconds": 37920,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "have",
+            "offsetMilliseconds": 38000,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "gained",
+            "offsetMilliseconds": 38120,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "something.",
+            "offsetMilliseconds": 38440,
+            "durationMilliseconds": 440
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 2,
+        "offsetMilliseconds": 39360,
+        "durationMilliseconds": 6560,
+        "text": "I would really like to apply and get a job in IT sector, maybe as a developer role.",
+        "words": [
+          {
+            "text": "I",
+            "offsetMilliseconds": 39360,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "would",
+            "offsetMilliseconds": 39600,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "really",
+            "offsetMilliseconds": 39840,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "like",
+            "offsetMilliseconds": 40160,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "to",
+            "offsetMilliseconds": 40480,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "apply",
+            "offsetMilliseconds": 40800,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "and",
+            "offsetMilliseconds": 41680,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "get",
+            "offsetMilliseconds": 42000,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "a",
+            "offsetMilliseconds": 42280,
+            "durationMilliseconds": 40
+          },
+          {
+            "text": "job",
+            "offsetMilliseconds": 42320,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "in",
+            "offsetMilliseconds": 42800,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "IT",
+            "offsetMilliseconds": 43160,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "sector,",
+            "offsetMilliseconds": 43440,
+            "durationMilliseconds": 560
+          },
+          {
+            "text": "maybe",
+            "offsetMilliseconds": 44000,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "as",
+            "offsetMilliseconds": 44280,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "a",
+            "offsetMilliseconds": 44760,
+            "durationMilliseconds": 40
+          },
+          {
+            "text": "developer",
+            "offsetMilliseconds": 44800,
+            "durationMilliseconds": 760
+          },
+          {
+            "text": "role.",
+            "offsetMilliseconds": 45560,
+            "durationMilliseconds": 360
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 46720,
+        "durationMilliseconds": 1440,
+        "text": "OK, that's great.",
+        "words": [
+          {
+            "text": "OK,",
+            "offsetMilliseconds": 46720,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "that's",
+            "offsetMilliseconds": 46960,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "great.",
+            "offsetMilliseconds": 47720,
+            "durationMilliseconds": 440
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 48800,
+        "durationMilliseconds": 3280,
+        "text": "Can I get your phone number to have some followups and stuff?",
+        "words": [
+          {
+            "text": "Can",
+            "offsetMilliseconds": 48800,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "I",
+            "offsetMilliseconds": 49080,
+            "durationMilliseconds": 40
+          },
+          {
+            "text": "get",
+            "offsetMilliseconds": 49120,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "your",
+            "offsetMilliseconds": 49320,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "phone",
+            "offsetMilliseconds": 49440,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "number",
+            "offsetMilliseconds": 49720,
+            "durationMilliseconds": 440
+          },
+          {
+            "text": "to",
+            "offsetMilliseconds": 50160,
+            "durationMilliseconds": 400
+          },
+          {
+            "text": "have",
+            "offsetMilliseconds": 50560,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "some",
+            "offsetMilliseconds": 50800,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "followups",
+            "offsetMilliseconds": 51040,
+            "durationMilliseconds": 560
+          },
+          {
+            "text": "and",
+            "offsetMilliseconds": 51600,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "stuff?",
+            "offsetMilliseconds": 51760,
+            "durationMilliseconds": 320
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 2,
+        "offsetMilliseconds": 52320,
+        "durationMilliseconds": 560,
+        "text": "Yes, sure.",
+        "words": [
+          {
+            "text": "Yes,",
+            "offsetMilliseconds": 52320,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "sure.",
+            "offsetMilliseconds": 52560,
+            "durationMilliseconds": 320
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 2,
+        "offsetMilliseconds": 53280,
+        "durationMilliseconds": 3120,
+        "text": "It's 9518387046.",
+        "words": [
+          {
+            "text": "It's",
+            "offsetMilliseconds": 53280,
+            "durationMilliseconds": 400
+          },
+          {
+            "text": "9518387046.",
+            "offsetMilliseconds": 53680,
+            "durationMilliseconds": 2720
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.7436348
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 57040,
+        "durationMilliseconds": 5280,
+        "text": "So would you be willing to join our NGO if given an opportunity to learn new skills?",
+        "words": [
+          {
+            "text": "So",
+            "offsetMilliseconds": 57040,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "would",
+            "offsetMilliseconds": 57360,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "you",
+            "offsetMilliseconds": 57600,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "be",
+            "offsetMilliseconds": 57680,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "willing",
+            "offsetMilliseconds": 57840,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "to",
+            "offsetMilliseconds": 58160,
+            "durationMilliseconds": 520
+          },
+          {
+            "text": "join",
+            "offsetMilliseconds": 58680,
+            "durationMilliseconds": 360
+          },
+          {
+            "text": "our",
+            "offsetMilliseconds": 59040,
+            "durationMilliseconds": 80
+          },
+          {
+            "text": "NGO",
+            "offsetMilliseconds": 59440,
+            "durationMilliseconds": 640
+          },
+          {
+            "text": "if",
+            "offsetMilliseconds": 60080,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "given",
+            "offsetMilliseconds": 60320,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "an",
+            "offsetMilliseconds": 60600,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "opportunity",
+            "offsetMilliseconds": 60720,
+            "durationMilliseconds": 520
+          },
+          {
+            "text": "to",
+            "offsetMilliseconds": 61240,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "learn",
+            "offsetMilliseconds": 61440,
+            "durationMilliseconds": 280
+          },
+          {
+            "text": "new",
+            "offsetMilliseconds": 61720,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "skills?",
+            "offsetMilliseconds": 61920,
+            "durationMilliseconds": 400
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.91459656
+      },
+      {
+        "speaker": 2,
+        "offsetMilliseconds": 62720,
+        "durationMilliseconds": 720,
+        "text": "Definitely.",
+        "words": [
+          {
+            "text": "Definitely.",
+            "offsetMilliseconds": 62720,
+            "durationMilliseconds": 720
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.91459656
+      },
+      {
+        "speaker": 2,
+        "offsetMilliseconds": 63440,
+        "durationMilliseconds": 4440,
+        "text": "I would definitely prefer trainings before actually joining the job.",
+        "words": [
+          {
+            "text": "I",
+            "offsetMilliseconds": 63440,
+            "durationMilliseconds": 160
+          },
+          {
+            "text": "would",
+            "offsetMilliseconds": 63680,
+            "durationMilliseconds": 200
+          },
+          {
+            "text": "definitely",
+            "offsetMilliseconds": 63880,
+            "durationMilliseconds": 1000
+          },
+          {
+            "text": "prefer",
+            "offsetMilliseconds": 65360,
+            "durationMilliseconds": 480
+          },
+          {
+            "text": "trainings",
+            "offsetMilliseconds": 65840,
+            "durationMilliseconds": 600
+          },
+          {
+            "text": "before",
+            "offsetMilliseconds": 66480,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "actually",
+            "offsetMilliseconds": 66800,
+            "durationMilliseconds": 400
+          },
+          {
+            "text": "joining",
+            "offsetMilliseconds": 67200,
+            "durationMilliseconds": 320
+          },
+          {
+            "text": "the",
+            "offsetMilliseconds": 67520,
+            "durationMilliseconds": 120
+          },
+          {
+            "text": "job.",
+            "offsetMilliseconds": 67640,
+            "durationMilliseconds": 240
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.91459656
+      },
+      {
+        "speaker": 1,
+        "offsetMilliseconds": 69200,
+        "durationMilliseconds": 240,
+        "text": "Thanks.",
+        "words": [
+          {
+            "text": "Thanks.",
+            "offsetMilliseconds": 69200,
+            "durationMilliseconds": 240
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.91459656
+      },
+      {
+        "speaker": 2,
+        "offsetMilliseconds": 69760,
+        "durationMilliseconds": 400,
+        "text": "Thank you.",
+        "words": [
+          {
+            "text": "Thank",
+            "offsetMilliseconds": 69760,
+            "durationMilliseconds": 240
+          },
+          {
+            "text": "you.",
+            "offsetMilliseconds": 70000,
+            "durationMilliseconds": 160
+          }
+        ],
+        "locale": "en-US",
+        "confidence": 0.91459656
+      }
+    ]
+  }
+}
